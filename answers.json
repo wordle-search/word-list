@@ -13942,5 +13942,12 @@
         "days_since_launch": 1991,
         "editor": "Tracy Bennett",
         "print_date": "2026-12-01"
+    },
+    {
+        "id": 4846,
+        "solution": "dorky",
+        "days_since_launch": 1992,
+        "editor": "Tracy Bennett",
+        "print_date": "2026-12-02"
     }
 ]
