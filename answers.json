@@ -13963,5 +13963,12 @@
         "days_since_launch": 1994,
         "editor": "Tracy Bennett",
         "print_date": "2026-12-04"
+    },
+    {
+        "id": 711,
+        "solution": "cress",
+        "days_since_launch": 1995,
+        "editor": "Tracy Bennett",
+        "print_date": "2026-12-05"
     }
 ]
