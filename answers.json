@@ -13970,5 +13970,12 @@
         "days_since_launch": 1995,
         "editor": "Tracy Bennett",
         "print_date": "2026-12-05"
+    },
+    {
+        "id": 1940,
+        "solution": "rally",
+        "days_since_launch": 1996,
+        "editor": "Tracy Bennett",
+        "print_date": "2026-12-06"
     }
 ]
