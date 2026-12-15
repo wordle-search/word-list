@@ -14026,5 +14026,12 @@
         "days_since_launch": 2003,
         "editor": "Tracy Bennett",
         "print_date": "2026-12-13"
+    },
+    {
+        "id": 864,
+        "solution": "vista",
+        "days_since_launch": 2004,
+        "editor": "Tracy Bennett",
+        "print_date": "2026-12-14"
     }
 ]
