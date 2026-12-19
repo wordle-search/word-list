@@ -14054,5 +14054,12 @@
         "days_since_launch": 2007,
         "editor": "Tracy Bennett",
         "print_date": "2026-12-17"
+    },
+    {
+        "id": 973,
+        "solution": "tread",
+        "days_since_launch": 2008,
+        "editor": "Tracy Bennett",
+        "print_date": "2026-12-18"
     }
 ]
